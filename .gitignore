@@ -30,8 +30,15 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (keep all real secrets out of git; only track the placeholder template)
 .env*
+!.env.example
+
+# local machine launchers & server logs
+server.log
+start-resuma-server.cmd
+start-resuma-silent.vbs
+Open Resuma.bat
 
 # vercel
 .vercel
